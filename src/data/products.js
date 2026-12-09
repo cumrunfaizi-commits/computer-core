@@ -1,3 +1,5 @@
+import { asset } from "../utils/asset";
+
 export const categories = [
   { id: "computers", name: "Computers", icon: "Monitor" },
   { id: "laptops", name: "Laptops", icon: "Laptop" },
@@ -634,5 +636,5 @@ export const products = [
 
 /* استفاده از تصاویر محلی به جای تصاویر خارجی */
 products.forEach((product) => {
-  product.image = `/images/products/product-${String(product.id).padStart(2, "0")}.jpg`;
+  product.image = asset(`/images/products/product-${String(product.id).padStart(2, "0")}.jpg`);
 });
